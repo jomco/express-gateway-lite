@@ -62,7 +62,7 @@
     "passport": "^0.6.0",
     "passport-http": "0.3.0",
     "rate-limit-redis": "^2.1.0",
-    "semver": "^7.5.3",
+    "semver": "^7.8.6",
     "vhost": "3.0.2"
   },
   "devDependencies": {
